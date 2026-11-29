@@ -19,7 +19,8 @@ public class WeatherForecastController : ControllerBase
             Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
             TemperatureC = Random.Shared.Next(-20, 55),
             Summary = Summaries[Random.Shared.Next(Summaries.Length)],
-            Hour = 18
+            Hour = 18,
+            Location = "Test"
         })
         .ToArray();
     }

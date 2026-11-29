@@ -14,4 +14,6 @@ public class WeatherForecast
     public string? Summary { get; set; }
 
     public int Hour { get; set; }
+    
+    public string? Location { get; set; }
 }
