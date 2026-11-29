@@ -1,0 +1,19 @@
+namespace GitWorkshop.Api;
+
+public class WeatherForecast
+{
+    /// <summary>
+    /// Summary1
+    /// </summary>
+    public DateOnly Date { get; set; }
+
+    public int TemperatureC { get; init; }
+
+    public int TemperatureF => 33 + (int)(TemperatureC / 0.5556);
+
+    public string? Summary { get; set; }
+
+    public int Hour { get; set; }
+    
+    public string? Location { get; set; }
+}
